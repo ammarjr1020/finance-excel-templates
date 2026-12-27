@@ -16,7 +16,7 @@ They were designed by an FP&A analyst who prepares cash flow forecasts and manag
 
 ⬇️ **[Download all 10 templates (zip)](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/all-templates.zip)**, or pick one below.
 
-👉 **[View the portfolio page](docs/index.html)** (it opens as a website once GitHub Pages is turned on)
+🌐 **[Open the portfolio website](https://ammarjr1020.github.io/finance-excel-templates/)**
 
 ---
 
