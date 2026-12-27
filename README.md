@@ -136,8 +136,7 @@ See when you will be debt-free and how much interest you will pay, month by mont
 
 ## Getting a template
 
-<!-- CONTACT: how buyers reach the owner goes here, once the owner decides. -->
-Contact details are coming soon.
+To order a template or ask a question, email **ammarabdelrazig98@gmail.com** and say which template you'd like. You'll get a reply with the price and how to pay.
 
 ## About the previews
 
