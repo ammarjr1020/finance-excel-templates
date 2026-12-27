@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finance Excel Templates</title>
+<meta name="description" content="Ten finance Excel templates: cash flow, month-end close, bank reconciliation, budgeting, projections, DCF valuation, bookkeeping, project planning and personal finance.">
+<style>
+:root{--bg:#dff1f7;--ink:#06222e;--soft:#46606b;--card:#fff;--line:#c3e0ea;--hot:#ff2e7e;--mint:#e9f7fb}
+@media (prefers-color-scheme:dark){:root{--bg:#06222e;--ink:#e6f4f9;--soft:#9fbfcb;--card:#0b3040;--line:#1b4658;--mint:#0a2b39}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Segoe UI",Helvetica,Arial,sans-serif}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+header{padding:56px 0 28px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.1;margin:0 0 14px}
+.lede{color:var(--soft);font-size:18px;max-width:40em;margin:0}
+.facts{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:22px 0 0}
+.facts li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:14px}
+.chips{display:flex;gap:8px;margin:28px 0 20px}
+.chips button{font:inherit;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;min-height:42px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips button:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.card{background:var(--card);border-radius:16px;border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column}
+.shot{display:block;background:var(--mint);border-bottom:1px solid var(--line)}
+.shot img{display:block;width:100%;height:auto}
+.body{padding:18px 20px 20px}
+h3{margin:0 0 6px;font-size:19px}
+.body p{margin:0 0 10px;color:var(--soft)}
+.body ul{margin:0;padding-left:18px;font-size:15px}
+section.contact{margin:44px 0 0;background:var(--ink);color:var(--bg);border-radius:18px;padding:32px}
+section.contact h2{margin:0 0 8px}
+footer{color:var(--soft);font-size:14px;padding:32px 0 48px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <h1>Finance Excel Templates</h1>
+ <p class="lede">Ten ready-to-use templates for cash flow, month-end close, bank reconciliation, budgeting, projections, valuation, bookkeeping, project planning and personal finance. Designed by an FP&amp;A analyst who prepares cash forecasts and management reports every month.</p>
+ <ul class="facts"><li>Guide sheet in every file</li><li>Sample and blank copy</li><li>Built-in checks</li><li>No macros</li><li>Excel and Google Sheets</li><li>Any currency</li></ul>
+</header>
+<div class="chips" role="group" aria-label="Filter templates">
+ <button type="button" data-f="all" aria-pressed="true">All</button>
+ <button type="button" data-f="biz" aria-pressed="false">Business</button>
+ <button type="button" data-f="per" aria-pressed="false">Personal</button>
+</div>
+<main class="grid" id="grid">
+  <article class="card" data-g="biz">
+   <a href="previews/13-week-cash-flow.svg" class="shot"><img src="previews/13-week-cash-flow.svg" alt="Preview of the 13-Week Cash Flow Forecast template" loading="lazy" width="800" height="450"></a>
+   <div class="body"><h3>13-Week Cash Flow Forecast</h3><p>See your bank balance week by week for the next 13 weeks and spot a cash gap before it happens.</p><ul><li>Base, Low and High scenarios</li><li>Warning when cash falls below your buffer</li><li>Ending cash in a second currency</li></ul></div>
+  </article>
+  <article class="card" data-g="biz">
+   <a href="previews/month-end-close-tracker.svg" class="shot"><img src="previews/month-end-close-tracker.svg" alt="Preview of the Month-End Close Tracker template" loading="lazy" width="800" height="450"></a>
+   <div class="body"><h3>Month-End Close Tracker</h3><p>Plan the close by working day and see what is overdue, by area and by owner.</p><ul><li>35 starter tasks, room for 60</li><li>Your weekend and public holidays</li><li>Dashboard with % complete</li></ul></div>
+  </article>
+  <article class="card" data-g="biz">
+   <a href="previews/bank-reconciliation.svg" class="shot"><img src="previews/bank-reconciliation.svg" alt="Preview of the Bank Reconciliation Tool template" loading="lazy" width="800" height="450"></a>
+   <div class="body"><h3>Bank Reconciliation Tool</h3><p>Match the bank statement to your books and get the difference to zero.</p><ul><li>Match IDs and possible-match flags</li><li>Deposits in transit and outstanding payments</li><li>300 lines on each side</li></ul></div>
+  </article>
+  <article class="card" data-g="biz">
+   <a href="previews/opex-capex-budget.svg" class="shot"><img src="previews/opex-capex-budget.svg" alt="Preview of the Opex and Capex Budget template" loading="lazy" width="800" height="450"></a>
+   <div class="body"><h3>Opex and Capex Budget</h3><p>Build a 12-month budget by department, with depreciation worked out for you.</p><ul><li>Monthly, annual, one-off and quarterly lines</li><li>Mid-year increases, any budget year</li><li>Summary by month, department and category</li></ul></div>
+  </article>
+  <article class="card" data-g="biz">
+   <a href="previews/5-year-financial-projections.svg" class="shot"><img src="previews/5-year-financial-projections.svg" alt="Preview of the 5-Year Financial Projections template" loading="lazy" width="800" height="450"></a>
+   <div class="body"><h3>5-Year Financial Projections</h3><p>A linked income statement, balance sheet and cash flow from a few drivers.</p><ul><li>Scenario switch on the dashboard</li><li>Balance sheet that always balances</li><li>Ratios, charts and checks</li></ul></div>
+  </article>
+  <article class="card" data-g="biz">
+   <a href="previews/dcf-valuation.svg" class="shot"><img src="previews/dcf-valuation.svg" alt="Preview of the DCF Valuation Model template" loading="lazy" width="800" height="450"></a>
+   <div class="body"><h3>DCF Valuation Model</h3><p>Value a business from five years of free cash flow, with sensitivity tables.</p><ul><li>Perpetuity or exit multiple, switchable</li><li>WACC builder or your own rate</li><li>Value per share and implied multiple</li></ul></div>
+  </article>
+  <article class="card" data-g="biz">
+   <a href="previews/small-business-bookkeeping.svg" class="shot"><img src="previews/small-business-bookkeeping.svg" alt="Preview of the Small Business Bookkeeping template" loading="lazy" width="800" height="450"></a>
+   <div class="body"><h3>Small Business Bookkeeping</h3><p>Simple books for a small business or freelancer, with invoices and a profit dashboard.</p><ul><li>Money in and out by category</li><li>Invoice list that flags overdue payments</li><li>Profit and cash for any month or the year</li></ul></div>
+  </article>
+  <article class="card" data-g="biz">
+   <a href="previews/project-planner-gantt.svg" class="shot"><img src="previews/project-planner-gantt.svg" alt="Preview of the Project Planner with Gantt Chart template" loading="lazy" width="800" height="450"></a>
+   <div class="body"><h3>Project Planner with Gantt Chart</h3><p>Plan tasks by phase and watch the Gantt chart fill in as work gets done.</p><ul><li>Working-day dates, any weekend</li><li>Late tasks flagged automatically</li><li>Dashboard with progress by phase</li></ul></div>
+  </article>
+  <article class="card" data-g="per">
+   <a href="previews/personal-budget-dashboard.svg" class="shot"><img src="previews/personal-budget-dashboard.svg" alt="Preview of the Personal Budget Dashboard template" loading="lazy" width="800" height="450"></a>
+   <div class="body"><h3>Personal Budget Dashboard</h3><p>Plan and track household money, then view any month or the full year.</p><ul><li>Budget vs actual by category</li><li>Savings rate and 50/30/20 check</li><li>Room for 600 transactions</li></ul></div>
+  </article>
+  <article class="card" data-g="per">
+   <a href="previews/debt-payoff-planner.svg" class="shot"><img src="previews/debt-payoff-planner.svg" alt="Preview of the Debt Payoff and Savings Planner template" loading="lazy" width="800" height="450"></a>
+   <div class="body"><h3>Debt Payoff and Savings Planner</h3><p>See when you will be debt-free and how much interest you will pay, month by month.</p><ul><li>Avalanche or snowball, switchable</li><li>Payoff date and interest for each debt</li><li>Savings goals with on-track status</li></ul></div>
+  </article>
+</main>
+<section class="contact">
+ <h2>Getting a template</h2>
+ <!-- CONTACT: how buyers reach the owner goes here, once the owner decides. -->
+ <p>Contact details are coming soon.</p>
+</section>
+<footer>All figures in the previews are invented sample data. Templates are licensed for use inside your own business or with your own clients, and are not to be resold or shared.</footer>
+</div>
+<script>
+const b=[...document.querySelectorAll('.chips button')];
+b.forEach(x=>x.addEventListener('click',()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));const f=x.dataset.f;document.querySelectorAll('.card').forEach(c=>c.hidden=!(f==='all'||c.dataset.g===f));}));
+</script>
+</body>
+</html>
