@@ -12,7 +12,9 @@ They were designed by an FP&A analyst who prepares cash flow forecasts and manag
 - Standard formulas only: no macros, works in Excel 2010 or later and in Google Sheets
 - Any currency
 
-This page shows previews and descriptions. The template files themselves are not shared here.
+**All 10 templates are free to download.**
+
+⬇️ **[Download all 10 templates (zip)](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/all-templates.zip)**, or pick one below.
 
 👉 **[View the portfolio page](docs/index.html)** (it opens as a website once GitHub Pages is turned on)
 
@@ -31,6 +33,8 @@ See your bank balance week by week for the next 13 weeks and spot a cash gap bef
 - Ending cash in a second currency
 - Sheets: Guide, Summary, Setup, Inputs, Scenarios, Forecast, Checks
 
+**Download:** [Sample copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/13-week-cash-flow-sample.xlsx) · [Blank copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/13-week-cash-flow-blank.xlsx)
+
 ### Month-End Close Tracker
 
 ![Month-End Close Tracker preview](previews/month-end-close-tracker.svg)
@@ -41,6 +45,8 @@ Plan the close by working day and see what is overdue, by area and by owner.
 - Due dates counted in working days from period end, skipping your weekend and public holidays
 - Dashboard with % complete, overdue tasks, progress by area and open work by owner
 - Sheets: Guide, Dashboard, Setup, Tasks, Checks
+
+**Download:** [Sample copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/month-end-close-tracker-sample.xlsx) · [Blank copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/month-end-close-tracker-blank.xlsx)
 
 ### Bank Reconciliation Tool
 
@@ -53,6 +59,8 @@ Match the bank statement to your books and get the difference to zero.
 - Room for 300 lines on each side
 - Sheets: Guide, Reconciliation, Setup, Bank Statement, Books, Checks
 
+**Download:** [Sample copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/bank-reconciliation-sample.xlsx) · [Blank copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/bank-reconciliation-blank.xlsx)
+
 ### Opex and Capex Budget
 
 ![Opex and Capex Budget preview](previews/opex-capex-budget.svg)
@@ -63,6 +71,8 @@ Build a 12-month operating and capital budget by department, with depreciation w
 - Straight-line depreciation for new assets from their purchase month
 - Summary by month, department and category, for any budget year
 - Sheets: Guide, Summary, Setup, Opex, Capex, Lists, Checks
+
+**Download:** [Sample copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/opex-capex-budget-sample.xlsx) · [Blank copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/opex-capex-budget-blank.xlsx)
 
 ### 5-Year Financial Projections
 
@@ -75,6 +85,8 @@ A linked income statement, balance sheet and cash flow statement for five years,
 - Key ratios, charts and checks
 - Sheets: Guide, Dashboard, Assumptions, Projections, Checks
 
+**Download:** [Sample copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/5-year-financial-projections-sample.xlsx) · [Blank copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/5-year-financial-projections-blank.xlsx)
+
 ### DCF Valuation Model
 
 ![DCF Valuation Model preview](previews/dcf-valuation.svg)
@@ -85,6 +97,8 @@ Value a business from five years of free cash flow, with sensitivity tables.
 - WACC builder or your own discount rate
 - Value per share and a cross-check of the implied multiple
 - Sheets: Guide, Dashboard, Inputs, DCF, Sensitivity, Checks
+
+**Download:** [Sample copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/dcf-valuation-sample.xlsx) · [Blank copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/dcf-valuation-blank.xlsx)
 
 ### Small Business Bookkeeping
 
@@ -97,6 +111,8 @@ Simple books for a small business or freelancer, with invoices and a profit dash
 - Profit and cash for any month or the full year
 - Sheets: Guide, Dashboard, Setup, Ledger, Invoices, Checks
 
+**Download:** [Sample copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/small-business-bookkeeping-sample.xlsx) · [Blank copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/small-business-bookkeeping-blank.xlsx)
+
 ### Project Planner with Gantt Chart
 
 ![Project Planner with Gantt Chart preview](previews/project-planner-gantt.svg)
@@ -107,6 +123,8 @@ Plan tasks by phase and watch a Gantt chart fill in as work gets done.
 - Late tasks flagged automatically
 - Dashboard with progress by phase
 - Sheets: Guide, Dashboard, Setup, Plan, Checks
+
+**Download:** [Sample copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/project-planner-gantt-sample.xlsx) · [Blank copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/project-planner-gantt-blank.xlsx)
 
 ## Personal finance templates
 
@@ -121,6 +139,8 @@ Plan and track household money, then view any month or the full year.
 - Room for 600 transactions
 - Sheets: Guide, Dashboard, Setup, Budget, Transactions, Checks
 
+**Download:** [Sample copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/personal-budget-dashboard-sample.xlsx) · [Blank copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/personal-budget-dashboard-blank.xlsx)
+
 ### Debt Payoff and Savings Planner
 
 ![Debt Payoff and Savings Planner preview](previews/debt-payoff-planner.svg)
@@ -132,12 +152,16 @@ See when you will be debt-free and how much interest you will pay, month by mont
 - Savings goals with on-track status
 - Sheets: Guide, Dashboard, Setup, Debts, Savings, Schedule, Checks
 
+**Download:** [Sample copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/debt-payoff-planner-sample.xlsx) · [Blank copy](https://github.com/ammarjr1020/finance-excel-templates/raw/main/templates/debt-payoff-planner-blank.xlsx)
+
 ---
 
-## Getting a template
+## Questions or custom work
 
-To order a template or ask a question, email **ammarabdelrazig98@gmail.com** and say which template you'd like. You'll get a reply with the price and how to pay.
+For questions, or if you'd like a template built around your own figures, email **ammarabdelrazig98@gmail.com**.
 
-## About the previews
+## Licence
 
-All figures in the previews are invented sample data for made-up businesses and households. The preview images and the text on this page are © the owner of this repository. The templates are licensed for use inside your own business or with your own clients, and are not to be resold or shared.
+The templates, preview images and text in this repository are free to use, share and adapt, including for commercial work, under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The one condition is credit: please mention the author and link back to this page.
+
+All figures in the sample copies and previews are invented sample data for made-up businesses and households.
